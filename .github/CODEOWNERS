@@ -1,0 +1,8 @@
+# Owners are requested for review on changes to these paths.
+# Solo project: GitHub does not require their approval unless branch protection says so.
+*                            @surya-8143
+/.github/                    @surya-8143
+/gitops/                     @surya-8143
+/Dockerfile                  @surya-8143
+/requirements*.txt           @surya-8143
+/scripts/                    @surya-8143
